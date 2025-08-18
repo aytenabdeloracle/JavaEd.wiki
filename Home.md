@@ -117,8 +117,8 @@ A space for **young developers** to present, learn, and network with JUG mentors
 ---
 
 ## 🎨 Duke Artwork
-![Duke in Education](https://jcp.org/images/initiatives/java_in_education/Duke-education.png)  
-![Duke in Education with Background](https://jcp.org/images/initiatives/java_in_education/JCP-Duke-JavaInEducation.png)
+- [🎨 Duke in Education](https://jcp.org/images/initiatives/java_in_education/Duke-education.png)  
+- [🌟 Duke in Education with Background](https://jcp.org/images/initiatives/java_in_education/JCP-Duke-JavaInEducation.png)
 
 ---
 
