@@ -1,4 +1,4 @@
-# 🌍 Java in Education Wiki  
+# 🌍 Java in Education Wiki
 **Empowering the Next Generation of Developers**
 
 ---
@@ -8,118 +8,177 @@
 - [📂 Materials](#-materials)
 - [🤝 How JUGs Can Participate](#-how-jugs-can-participate)
 - [🎥 Videos](#-videos)
-- [🌟 Success Stories](#-success-stories)
+- [🌟 Experience of JUG Leaders and Their Success Stories](#-experience-of-jug-leaders-and-their-success-stories)
 - [🎓 Oracle Academy](#-oracle-academy)
 - [👩‍💻 Junior Java Developer Meetings](#-junior-java-developer-meetings)
-- [📘 Hosted Info](#-hosted-info)
+- [📘 Information Hosted on Wiki Page](#-information-hosted-on-wiki-page)
 - [🔧 Resources](#-resources)
-- [🎨 Duke Artwork](#-duke-artwork)
+- [🎨 Duke Artwork for Java in Education](#-duke-artwork-for-java-in-education)
+
+---
+
+## ✨ Introduction
+Java moves our world. Java helps you stay safe, connected with your friends and family, and grow every day. It powers apps on your phone, enterprise cloud systems, and even the latest frontiers like **Quantum Computing, Artificial Intelligence, and Blockchain**.  
+
+As we celebrate **30 years of Java in 2025**, let’s pass the baton to the next generation. Java community leaders (through JUGs) are uniquely positioned to inspire students and junior developers worldwide.  
+
+🌍 This effort is **global, JUG-led, and supported by the JCP program.**  
+💡 Our world. Moved by Java!  
+
+Join us to grow your local community and keep Java alive for future innovators.  
+Hashtag: **#MovedByJava**
+
+📖 Recent Articles:
+- [JUGPH: Java in Education Initiative](https://jcp.org/en/press/news/JUGPH_Java_in_Education_initiative)  
+- [InfoQ: Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/)  
+- [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students)  
+- [Java in Education - March 2024](https://github.com/jcp-org/Java-in-Education/wiki/Java-in-Education-%E2%80%90-March-2024)  
 
 ---
 
 ## ✨ Purpose
-> 🧩 **Bridge the gap** between classrooms and the real world of Java development.  
-This wiki is a hub for **Java User Groups (JUGs)** to connect with schools, colleges, and universities through workshops, talks, and mentorship.
+This wiki helps **JUGs** promote Java in their local educational institutions.  
 
-- 🏫 **For Students**: Internships, open-source projects, and career opportunities.  
-- 👩‍🏫 **For Educators**: Materials, best practices, and curriculum support.  
-- 💻 **For Developers**: A platform to inspire the next wave of Java professionals.  
+Goals:
+- 🏫 Bridge the gap between **education and industry**.  
+- 🤝 Provide networking, mentoring, and internships.  
+- 🔧 Share open-source assignments and real-world projects.  
+- 💡 Break myths about Modern Java and showcase its power.
 
 ---
 
 ## 📂 Materials
-### 🔹 Featured
-- [📹 *Machine Learning with Java* (Video)](https://jcp.org/files/initiatives/java-in-education/materials/2024/ML_AI_RecognitionWithJavaJSR381.mp4)  
-- [📄 *Machine Learning with Java* (PDF)](https://github.com/jcp-org/Java-in-Education/blob/main/AI%20and%20ML%20with%20Java%20-%20PredAI%20and%20GenAI%20June%202025.pdf)  
-- [📝 Speaker Notes (PDF)](https://github.com/jcp-org/Java-in-Education/blob/main/New_Java_Features_Plus_JSR381_VisRec_ML.pdf)
+### 1. Java Feature Enhancements & JSR 381
+- [📹 Video](https://jcp.org/files/initiatives/java-in-education/materials/2024/ML_AI_RecognitionWithJavaJSR381.mp4)  
+- [📄 PDF (Updated 2025)](https://github.com/jcp-org/Java-in-Education/blob/main/AI%20and%20ML%20with%20Java%20-%20PredAI%20and%20GenAI%20June%202025.pdf)  
+- [🎙 Speaker Notes Video](https://jcp.org/files/initiatives/java-in-education/materials/2023/Java_in_Education_speaker_notes_July2023.mp4)  
+- [📄 Speaker Notes PDF](https://github.com/jcp-org/Java-in-Education/blob/main/New_Java_Features_Plus_JSR381_VisRec_ML.pdf)  
+- [📊 Speaker Notes PPTX](https://jcp.org/files/initiatives/java-in-education/materials/2023/New_Java_Features_Plus_JSR381_VisRec_ML.pptx)  
 
-<details>
-<summary>📘 More Materials</summary>
+**Abstract:** Discusses Java feature enhancements and Machine Learning (JSR 381 Visual Recognition).  
 
-- Java in Education v2.5 (EN & ES) [📄 PDF](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.5.pdf) | [📊 PPTX](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.5.pptx)  
-- *What is Java & Why Learn It?* (EN, ES, JP versions)  
-- *A Day in the Life of a Software Engineer* (Sample Presentations)  
-</details>
+---
+
+### 2. Java in Education for JUGs v2.5 – Modern Features
+- English v2.5 [📄 PDF](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.5.pdf) | [📊 PPTX](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.5.pptx)  
+- Spanish v2.0 [📄 PDF](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pdf) | [📊 PPTX](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pptx)  
+
+**Target Audience:** Educators, CS students, developers.  
+**Abstract:** Covers Java SE 9–25 enhancements, modern coding examples, and comparison with other languages.  
+
+---
+
+### 3. What is Java & Why Should You Learn It?
+- English (2024) [📄 PDF](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pdf) | [📊 PPTX](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pptx)  
+- Spanish (2023) [📄 PDF](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Dec_2023_es.pdf)  
+- Japanese (2024) [📄 PDF](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024_jp.pdf)  
+
+**Abstract:** Explains how Java powers global platforms (Google, Amazon, Wikipedia, Spotify) and why learning Java leads to career success.  
+
+Ways to get involved:  
+- Join your local JUG  
+- Grow your network → internships  
+- Contribute to open source  
+
+---
+
+### 4. A Day in the Life of a Software Engineer
+- [Java Cloud Engineer (Oracle)](https://github.com/jcp-org/Java-in-Education/blob/main/Faculty_Day_23_Presentation.pdf)  
+- [IBM Java Developers](https://github.com/jcp-org/Java-in-Education/blob/main/A_Day_in_the_Life_of_IBM_Java_Software_Developer.pdf)  
+
+**Abstract:** Inspires students by showcasing real-world engineering roles.  
 
 ---
 
 ## 🤝 How JUGs Can Participate
+**How to Get Started**  
+- Host JUG workshops  
+- Invite local teachers  
+- Explore [Best Practices for Mentoring](Best-Practices-for-Teaching-and-Mentoring)  
 
-### 🚀 Get Started
-- Host a **Java in Education workshop** in your JUG.  
-- Invite **local teachers** to co-present.  
-- Explore [Best Practices for Mentoring](Best-Practices-for-Teaching-and-Mentoring).
+**At Universities**  
+- Run hackathons, Java Days, guest lectures  
+- Help students with Oracle Java Certification  
+- Share internships, update curricula  
 
-### 🎓 Universities
-- Organize **hackathons, Java Days, and guest lectures**.  
-- Connect students with **internships**.  
-- Encourage **Oracle Java Certifications**.  
-
-### 🏫 Secondary Schools
-- Partner with 1–2 schools to pilot workshops.  
-- Share [Devoxx4Kids materials](https://github.com/devoxx4kids).  
-- Run “Meet a Programmer” sessions.  
+**At Schools**  
+- Partner with 1–2 schools for workshops  
+- Host “Meet a Programmer” days  
+- Use [Devoxx4Kids](https://github.com/devoxx4kids) tools (Scratch, Alice, BlueJ, Greenfoot)  
 
 ---
 
 ## 🎥 Videos
-> 🎬 *Hear from leaders, champions, and educators across the Java world.*
-
-- [Heather VanCura – VP, Oracle & JCP Chair](https://www.youtube.com/watch?v=ZYXBax6S5-I)  
-- [Barry Burd – *Java for Dummies* Author](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Barry_Burd.mp4)  
-- [Edwin Derks – Java Champion](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Edwin_Derks.mp4)  
+Hear from global leaders, champions, and educators:  
+- [Heather VanCura – VP, Oracle](https://www.youtube.com/watch?v=ZYXBax6S5-I)  
+- [Barry Burd – *Java for Dummies*](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Barry_Burd.mp4)  
 - [Ken Fogel – CS Educator](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Ken_Fogel.mp4)  
-- ...and more!  
+- [Mala Gupta – Author & Educator](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Mala_Gupta.mp4)  
+- [Edwin Derks – Java Champion](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Edwin_Derks.mp4)  
+- …and many more!  
 
-📌 Want to contribute? [Submit your video](https://forms.gle/qJzjdU1drytnEV8D8).
+👉 Want to contribute? [Submit your video here](https://forms.gle/qJzjdU1drytnEV8D8)  
 
 ---
 
-## 🌟 Success Stories
-Real-world impact from JUG leaders worldwide:
-
+## 🌟 Experience of JUG Leaders and Their Success Stories
 - [Bazlur Rahman – Bangladesh JUG](Bangladesh-JUG-Leaders-Experience-Working-with-the-Junior-Developers)  
 - [Mala Gupta – Guest Lectures](http://ejavaguru.com/about/JavaInEduWithMala.html)  
-- [Garden State JUG – New Jersey, USA](https://jcp.org/en/press/news/Garden_State_JUG_Brings_Students_into_the_Fold)  
+- [Garden State JUG – New Jersey](https://jcp.org/en/press/news/Garden_State_JUG_Brings_Students_into_the_Fold)  
 - [Buhake Sindi – Devoxx4Kids South Africa](Kids-Experiencing-Programming-in-Java---Devoxx4Kids-South-Africa)  
+- [Constantin Drabo – Burkina Faso](https://jcp.org/files/initiatives/java-in-education/materials/2020/Presentation_Java_in_Education_Burkina_Faso_August2020.pdf)  
 
 ---
 
 ## 🎓 Oracle Academy
-- [🔗 Oracle Academy Overview](https://academy.oracle.com/en/oa-web-overview.html)  
-- [📚 Workshops](https://academy.oracle.com/en/training-workshops.html)  
-- [🌍 Global Membership Directory](https://academy.oracle.com/en/membership-member-institutions.html)
+- [Oracle Academy Overview](https://academy.oracle.com/en/oa-web-overview.html)  
+- [Membership Directory](https://academy.oracle.com/en/membership-member-institutions.html)  
+- [Workshops](https://academy.oracle.com/en/training-workshops.html)  
+- [Overview PDF](https://jcp.org/files/initiatives/java-in-education/materials/2020/Oracle_Academy_Overview_Java_Sept_2020_JUG.pdf)  
 
 ---
 
 ## 👩‍💻 Junior Java Developer Meetings
-- Details: [Meeting Info](Junior-Java-Developer-Meetings)  
-A space for **young developers** to present, learn, and network with JUG mentors.
+- [Meeting Information](Junior-Java-Developer-Meetings)  
 
 ---
 
-## 📘 Hosted Info
-✔️ Session resources (slides, templates, recordings)  
-✔️ Devoxx4Kids materials  
-✔️ Tips for connecting with schools & universities  
-✔️ Different session formats (50min, half-day, full-day workshops)  
+## 📘 Information Hosted on Wiki Page
+- Session resources (slides, templates, recordings)  
+- Devoxx4Kids materials  
+- Tips for working with educators  
+- Suggested session types (50 min, half-day, full-day)  
 
 ---
 
 ## 🔧 Resources
-- [Learn.Java](https://learn.java) – Beginner-friendly learning hub  
-- [Ken Fogel: *How My Views Changed*](https://youtu.be/ChEBO4d2U0o?t=0)  
-- [Free OSS Tested with OpenJDK](https://wiki.openjdk.java.net/display/quality/Quality+Outreach)  
-- [Oracle Certifications](https://education.oracle.com/)  
+
+### 👩‍🎓 For Students
+- [Learn.Java](https://learn.java) – beginner-friendly learning  
+- [Oracle Java Certifications](https://education.oracle.com/oracle-certified-professional-java-se-11-developer/trackp_OCPJAV11)  
+- [Java Explorer Path](https://learn.oracle.com/ols/learning-path/java-explorer/40805/79726)  
 - [Java Kata by BNY Mellon](https://github.com/BNYMellon/CodeKatas)  
+
+### 👩‍🏫 For Teachers & Educators
+- [Devoxx4Kids Workshop Materials](https://www.devoxx4kids.org/materials/workshops/oracle-academy/)  
+- [Organize Teaching Online (Jose Paumard)](Organize-Teaching-Online-Material) – [English Doc](https://jcp.org/files/initiatives/java-in-education/materials/2020/Enseigner_en_ligne_English.docx) | [French Doc](https://jcp.org/files/initiatives/java-in-education/materials/2020/Enseigner_en_ligne.docx)  
 - [The Joy of Code (YouTube)](https://www.youtube.com/watch?v=oQrYoTQAOCc)  
 
+### 👥 For JUG Leaders
+- [Speakers Bureau for JUGs](Speakers-Bureau-for-JUGs)  
+- [Ken Fogel: *How My Views Changed*](https://youtu.be/ChEBO4d2U0o?t=0)  
+- [Recording: Launch of Java in Education Program (2020)](https://jcp.org/aboutJava/communityprocess/media/Public-EC-Meeting-June-2020.mp4)  
+
+### 🌍 General / Community
+- [OpenJDK Quality Outreach Projects](https://wiki.openjdk.java.net/display/quality/Quality+Outreach)  
+- [Certification Community Discussions](https://community.oracle.com/tech/welcome/categories/3461)  
+- [New Java Features – Java 9–14 (Slides)](https://speakerdeck.com/cguntur/java-9-java-14-featuers-and-enhancements)  
+- [Learn Java with Jose Paumard (French YouTube)](https://www.youtube.com/channel/UCIatmtIm9z5YEWuHbrUMLsw)  
+
 ---
 
-## 🎨 Duke Artwork
+## 🎨 Duke Artwork for Java in Education
 - [🎨 Duke in Education](https://jcp.org/images/initiatives/java_in_education/Duke-education.png)  
-- [🌟 Duke in Education with Background](https://jcp.org/images/initiatives/java_in_education/JCP-Duke-JavaInEducation.png)
+- [🌟 Duke in Education with Background](https://jcp.org/images/initiatives/java_in_education/JCP-Duke-JavaInEducation.png)  
 
 ---
-
-🌟 *Our world. Moved by Java. Join us and inspire the next generation.* 🌟
