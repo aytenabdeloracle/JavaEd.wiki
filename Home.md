@@ -123,24 +123,77 @@ Come for Java; stay for all the fun!
 <summary><b>Click to expand participation details</b></summary>
 
 ### 🟢 How to Get Started
-- Host JUG workshops.  
-- Invite local teachers to co-present.  
-- Explore [Best Practices for Mentoring](Best-Practices-for-Teaching-and-Mentoring).  
+#### Host a Workshop in Your JUG
+Encourage interest in members of your JUG to consider participating in this initiative.  
 
-### 🏫 At Universities
-- Reach out to professors, assistants, and student associations.  
-- Host **Java hack days**, guest lectures, or CS workshops.  
-- Offer internships and help update curricula.  
-- Share Oracle Java Certification opportunities.  
-- Hold JUG meetings (virtual or in-person) for students.  
+#### Best Practices for Teaching and Mentoring
+Learn how to work with students at different ages or levels, and explore best practices for mentoring in the workplace.  
 
-### 🎒 At Secondary Schools
-- Start with **1–2 target schools** to build relationships.  
-- Host a **“Meet a Programmer” day**.  
-- Run **2–3 hour workshops** with teachers’ support.  
-- Share [Devoxx4Kids](https://github.com/devoxx4kids) and [Oracle Academy materials](https://www.devoxx4kids.org/materials/workshops/oracle-academy/).  
-- Encourage teachers to use tools like **Scratch, Alice, BlueJ, Greenfoot**.  
-- Invite teachers/students to JUG meetups.  
+#### Invite Local Teachers
+Invite local teachers to attend or co-present with you. Don’t make it overwhelming for them to attend or co-present.  
+
+---
+
+### 🏫 Reaching Out to Universities
+#### Reach Out to Professors, Student Associations, or Assistants
+Try to figure out what they are looking for from the industry.  
+
+#### Host Sessions by Industry Professionals
+Offer to host sessions by industry professionals (from your JUG) at their educational institutions.  
+
+#### Organize Hack Days
+Offer to help or organize **Java hack days**.  
+
+#### Be a Guest Speaker
+Offer to be a guest speaker at a **computer science, object-oriented programming, or Java course**.  
+
+#### Hold JUG Meetings for Students
+Hold a JUG meeting (virtual or in-person) for students.  
+
+#### Encourage Joining Your JUG
+Encourage students and their professors to join your JUG or its mailing list.  
+
+#### Share Internship Opportunities
+Professors are actively looking out for internships for their students in good organizations. JUGs can help by sharing any open internships.  
+
+#### Promote Oracle Java Certifications
+Encourage students to write **Oracle's Java Programmer Certification exams**. Recognized worldwide, these certifications help students master Java and gain opportunities to work with great projects and organizations.  
+
+#### Help Update University Curriculum
+Assist professors with updating their curriculum or provide advice on it.  
+
+---
+
+### 🎒 Secondary School Student Engagement
+#### Reach Out to Schools
+Connect with schools at all levels, especially those offering computer courses or after-school programs.  
+
+#### Identify Target Schools
+Start with just one or two schools as targets to establish a relationship and get familiar with their facilities.  
+
+#### Host a “Meet a Programmer” Day
+Offer to host a **‘Meet a Programmer’ day** at a school as a way to start the relationship.  
+
+#### Lead Student Activities
+Prepare a **2–3 hour activity** that your JUG members could lead with the assistance of the school’s teaching staff.  
+
+#### Share Devoxx4Kids & Oracle Academy
+Share [Devoxx4Kids](https://github.com/devoxx4kids) and [Devoxx4Kids – Oracle Academy](https://www.devoxx4kids.org/materials/workshops/oracle-academy/) with teachers.  
+Offer to go over the lesson plans with them. You can also **modify and translate materials** in the GitHub repo. Encourage the use of tools such as:  
+- [Scratch](https://scratch.mit.edu/)  
+- [Alice](https://www.alice.org/)  
+- [BlueJ](https://www.bluej.org/)  
+- [Greenfoot](https://www.greenfoot.org/home)  
+
+#### Invite Teachers & Students to Meetups
+Encourage teachers or students from your local educational institutions to attend your meetups.  
+Invite them to **volunteer or deliver sessions**.  
+
+#### Visit Schools to Host Workshops
+Visit your local educational institutions and host a session or workshop.  
+
+#### Present Sample Sessions
+Once you have scheduled a session with an educational institution, present one of the **sample sessions** from the [materials section](#-materials).  
 
 </details>
 
