@@ -54,8 +54,8 @@ Goals:
 <details>
 <summary><b>1. Java Feature Enhancements & JSR 381</b> (click to expand)</summary>
 
-- [📹 Video](https://jcp.org/files/initiatives/java-in-education/materials/2024/ML_AI_RecognitionWithJavaJSR381.mp4)  
-- [📄 PDF (Updated 2025)](https://github.com/jcp-org/Java-in-Education/blob/main/AI%20and%20ML%20with%20Java%20-%20PredAI%20and%20GenAI%20June%202025.pdf)  
+- [📹 Machine Learning with Java Video](https://jcp.org/files/initiatives/java-in-education/materials/2024/ML_AI_RecognitionWithJavaJSR381.mp4)  
+- [📄 Machine Learning with Java PDF (Updated 2025)](https://github.com/jcp-org/Java-in-Education/blob/main/AI%20and%20ML%20with%20Java%20-%20PredAI%20and%20GenAI%20June%202025.pdf)  
 - [🎙 Speaker Notes Video](https://jcp.org/files/initiatives/java-in-education/materials/2023/Java_in_Education_speaker_notes_July2023.mp4)  
 - [📄 Speaker Notes PDF](https://github.com/jcp-org/Java-in-Education/blob/main/New_Java_Features_Plus_JSR381_VisRec_ML.pdf)  
 - [📊 Speaker Notes PPTX](https://jcp.org/files/initiatives/java-in-education/materials/2023/New_Java_Features_Plus_JSR381_VisRec_ML.pptx)  
