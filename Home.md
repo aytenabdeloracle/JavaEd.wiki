@@ -107,8 +107,8 @@ Come for Java; stay for all the fun!
 <details>
 <summary><b>4. A Day in the Life of a Software Engineer</b> (click to expand)</summary>
 
-- [Java Cloud Engineer (Oracle)](https://github.com/jcp-org/Java-in-Education/blob/main/Faculty_Day_23_Presentation.pdf)  
-- [IBM Java Developers](https://github.com/jcp-org/Java-in-Education/blob/main/A_Day_in_the_Life_of_IBM_Java_Software_Developer.pdf)  
+- [Day in the Life of a Java Cloud Engineer (Oracle)](https://github.com/jcp-org/Java-in-Education/blob/main/Faculty_Day_23_Presentation.pdf)  
+- [Day in the Life of IBM Java Developers](https://github.com/jcp-org/Java-in-Education/blob/main/A_Day_in_the_Life_of_IBM_Java_Software_Developer.pdf)  
 
 **Target Audience:** Students curious about software engineering careers.  
 **Abstract:** Sample presentations by professionals that inspire students by showing real-world engineering roles and their impact.  
