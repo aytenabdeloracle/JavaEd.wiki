@@ -291,3 +291,7 @@ Hear from global leaders, champions, and educators:
 ## 🎨 Duke Artwork for Java in Education
 - [🎨 Duke in Education](https://jcp.org/images/initiatives/java_in_education/Duke-education.png)  
 - [🌟 Duke in Education with Background](https://jcp.org/images/initiatives/java_in_education/JCP-Duke-JavaInEducation.png)  
+
+## 💬 Join the Discussion
+Have feedback or ideas? Share them in our [GitHub Discussions](https://github.com/aytenabdeloracle/JavaEd/discussions).
+
